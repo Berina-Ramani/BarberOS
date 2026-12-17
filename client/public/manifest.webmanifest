@@ -1,0 +1,16 @@
+{
+  "name": "BarberOS — Menaxhimi i berberhanes",
+  "short_name": "BarberOS",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f6f2",
+  "theme_color": "#292821",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
